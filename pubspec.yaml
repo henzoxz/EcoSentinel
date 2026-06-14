@@ -1,0 +1,73 @@
+name: eco_sentinel
+
+description: "Monitoramento Ambiental Inteligente - EcoSentinel"
+
+publish_to: 'none'
+
+
+
+version: 1.0.0+1
+
+
+
+environment:
+
+  sdk: '>=3.0.0 <4.0.0'
+
+
+
+dependencies:
+
+  flutter:
+
+    sdk: flutter
+
+
+
+  # Banco de dados local permanente
+
+  sqflite: ^2.3.0
+
+  path: ^1.9.0
+
+
+
+  # Icones adicionais do Material Design (caso use no projeto)
+
+  cupertino_icons: ^1.0.6
+
+  shared_preferences: ^2.5.5
+
+  flutter_map: ^8.3.0
+
+  latlong2: ^0.9.1
+
+  google_maps_flutter: ^2.17.1
+
+
+
+dev_dependencies:
+
+  flutter_test:
+
+    sdk: flutter
+
+
+
+  # Linters padrão do Flutter para manter o código limpo
+
+  flutter_lints: ^3.0.0
+
+
+
+flutter:
+
+  uses-material-design: true
+
+
+
+  # Se você for usar imagens locais futuramente, você irá descomentar as linhas abaixo:
+
+  # assets:
+
+  #   - assets/
